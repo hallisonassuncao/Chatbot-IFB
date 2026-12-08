@@ -1,4 +1,4 @@
-# Chatbot IFB — Campus São Sebastião
+# Chatbot IFB 
 Protótipo acadêmico não oficial baseado no documento de requisitos fornecido.
 
 ## Executar no Windows (PowerShell)
