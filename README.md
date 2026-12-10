@@ -1,5 +1,5 @@
 
-# 🤖 Chatbot — Processo Seletivo IFB
+# 🤖 Chatbot — IFB
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
@@ -483,7 +483,7 @@ O sistema não substitui os canais oficiais de atendimento do Instituto Federal 
 ## 👨‍💻 Autoria
 
 - **Autor:** Hallison Assunção
-- **Projeto:** Chatbot do Processo Seletivo
+- **Projeto:** Chatbot IFB
 - **Área:** Desenvolvimento de Software Full Stack
 - **Instituição:** Instituto Federal de Brasília (IFB)
 
