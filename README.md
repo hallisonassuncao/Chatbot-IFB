@@ -1,51 +1,25 @@
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:15803D,100:22C55E&height=200&section=header&text=Chatbot%20IFB&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38" width="100%"/>
-
 # 🤖 Chatbot — Processo Seletivo IFB
-
-### Sistema de Atendimento e Orientação Acadêmica
-
-**Tecnologia • Educação • Automação • Inovação**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=Chatbot+de+Atendimento+Acad%C3%AAmico;Automatiza%C3%A7%C3%A3o+de+Informa%C3%A7%C3%B5es;Tecnologia+aplicada+%C3%A0+Educa%C3%A7%C3%A3o"/>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-![API](https://img.shields.io/badge/API-JSON-009688?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Protótipo-22C55E?style=for-the-badge)
-![WhatsApp](https://img.shields.io/badge/WhatsApp-Integração%20Futura-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
-
----
-
-[Sobre](#-sobre-o-projeto) •
-[Funcionalidades](#-funcionalidades) •
-[Tecnologias](#-tecnologias-utilizadas) •
-[Arquitetura](#-arquitetura-do-sistema) •
-[Instalação](#-instalação-e-execução) •
-[Roadmap](#-roadmap) •
-[Autoria](#-autoria)
-
-</div>
-
----
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![JSON](https://img.shields.io/badge/API-JSON-009688?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Protótipo-15803D?style=for-the-badge)
 
 ## 📋 Sobre o projeto
 
-O **Chatbot-IFB** é um protótipo acadêmico de atendimento automatizado, desenvolvido para auxiliar na disponibilização de informações relacionadas ao processo seletivo do Instituto Federal de Brasília (IFB).
+Sistema de atendimento automatizado desenvolvido para auxiliar na disponibilização de informações relacionadas ao processo seletivo do Instituto Federal de Brasília (IFB).
 
-A aplicação oferece uma interface conversacional integrada a um backend Django, permitindo que os usuários consultem informações previamente cadastradas por meio de um menu interativo.
+A aplicação utiliza uma arquitetura Full Stack com Python, Django, JavaScript e SQLite, disponibilizando uma interface conversacional integrada a uma API JSON.
 
-O projeto busca facilitar o acesso às informações acadêmicas, reduzir dúvidas recorrentes e demonstrar a aplicação de tecnologias web na automação de serviços educacionais.
+O sistema permite consultar informações previamente cadastradas, navegar por opções de atendimento e administrar conteúdos por meio do Django Admin.
 
 > [!IMPORTANT]
-> Este projeto possui caráter acadêmico e experimental. Não representa um canal oficial de atendimento do Instituto Federal de Brasília.
+> Este projeto é um protótipo acadêmico não oficial, desenvolvido com base no documento de requisitos fornecido. Não representa um canal oficial de atendimento do IFB.
 
 ---
 
@@ -54,114 +28,64 @@ O projeto busca facilitar o acesso às informações acadêmicas, reduzir dúvid
 - Automatizar o atendimento de dúvidas recorrentes.
 - Facilitar o acesso às informações do processo seletivo.
 - Centralizar conteúdos e orientações acadêmicas.
-- Disponibilizar uma interface intuitiva e acessível.
-- Permitir a atualização administrativa das informações.
-- Aplicar boas práticas de desenvolvimento Full Stack.
-- Preparar a evolução para futuros canais de atendimento.
-- Promover a privacidade e a proteção dos dados.
+- Disponibilizar uma interface de atendimento intuitiva.
+- Permitir o gerenciamento administrativo das informações.
+- Integrar frontend, backend e banco de dados.
+- Aplicar boas práticas de desenvolvimento de software.
+- Preparar o sistema para futuras integrações.
 
 ---
 
 ## 🚀 Funcionalidades
 
-| Funcionalidade | Descrição |
-|---|---|
-| 🤖 Chatbot Web | Interface de atendimento automatizado. |
-| 📋 Menu Interativo | Navegação por opções numeradas de 1 a 9. |
-| 💬 Respostas Automatizadas | Consulta de conteúdos previamente cadastrados. |
-| 🔄 Navegação | Retorno ao menu principal por comando. |
-| ⚙️ Painel Administrativo | Gerenciamento de conteúdos pelo Django Admin. |
-| 📚 Fontes Oficiais | Associação das respostas às respectivas fontes. |
-| 🔌 API JSON | Comunicação entre frontend e backend. |
-| 🗄️ Banco de Dados | Persistência das informações com SQLite. |
-| 📊 Logs | Registro de operações sem texto livre ou telefone. |
-| 🧪 Testes | Testes automatizados com Django. |
+- Interface web de atendimento automatizado.
+- Menu interativo com opções de 1 a 9.
+- Consulta de conteúdos previamente cadastrados.
+- Exibição de respostas e respectivas fontes oficiais.
+- Retorno ao menu principal.
+- Administração de conteúdos pelo Django Admin.
+- Autenticação administrativa.
+- Comunicação por meio de API JSON.
+- Persistência de dados com SQLite.
+- Registro de logs sem texto livre ou telefone.
+- Testes automatizados.
 
 ---
 
 ## 🛠️ Tecnologias utilizadas
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,html,css,js,sqlite,powershell,git,github,vscode&perline=10"/>
-</p>
-
 | Tecnologia | Finalidade |
 |---|---|
-| Python | Linguagem principal do backend. |
-| Django | Framework de desenvolvimento web. |
-| HTML5 | Estrutura da interface. |
-| CSS3 | Estilização da aplicação. |
-| JavaScript | Interatividade e comunicação com a API. |
-| SQLite | Banco de dados relacional. |
-| JSON | Formato de comunicação entre componentes. |
-| Django Admin | Administração dos conteúdos. |
-| PowerShell | Configuração do ambiente Windows. |
-| Git e GitHub | Controle de versão. |
-| Visual Studio Code | Ambiente de desenvolvimento. |
+| Python | Linguagem principal do backend |
+| Django | Framework de desenvolvimento web |
+| JavaScript | Interatividade da aplicação |
+| HTML5 | Estrutura da interface |
+| CSS3 | Estilização da aplicação |
+| SQLite | Banco de dados relacional |
+| JSON | Comunicação entre frontend e backend |
+| Django Admin | Administração dos conteúdos |
+| PowerShell | Configuração e execução do ambiente |
+| Git e GitHub | Controle de versão |
 
 ---
 
-## 🏗️ Arquitetura do sistema
+## 📂 Estrutura do projeto
 
-```mermaid
-flowchart TD
-    A[Usuário] --> B[Interface Web]
-    B --> C[JavaScript]
-    C --> D[API JSON]
-    D --> E[Backend Django]
-    E --> F[Processamento da Consulta]
-    F --> G[(SQLite)]
-    G --> F
-    F --> H[Resposta]
-    H --> B
-
-    I[Administrador] --> J[Django Admin]
-    J --> G
-
-    E --> K[Registro de Logs]
-```
-
-A arquitetura funcional é organizada em camadas, separando a interface de atendimento, o processamento das consultas, a administração de conteúdo e a persistência dos dados.
-
----
-
-## 🔄 Fluxo de atendimento
-
-```mermaid
-flowchart TD
-    A[Início do Atendimento] --> B[Menu Principal]
-    B --> C[Usuário seleciona uma opção]
-    C --> D{Opção válida?}
-    D -->|Sim| E[Consultar conteúdo cadastrado]
-    D -->|Não| B
-    E --> F[Apresentar resposta]
-    F --> G[Apresentar fonte oficial]
-    G --> H[Usuário digita menu]
-    H --> B
-```
-
-O atendimento utiliza opções numeradas e respostas previamente cadastradas, permitindo maior controle sobre as informações apresentadas.
-
-O diagrama representa conceitualmente o fluxo de atendimento.
-
----
-
-## 💬 Funcionamento do chatbot
-
-O usuário acessa a interface web e seleciona uma das opções disponíveis no menu.
-
-O backend consulta o conteúdo correspondente no banco de dados e retorna a resposta cadastrada.
-
-Para retornar ao menu principal, utilize:
+Principais arquivos e diretórios identificados nas instruções de execução:
 
 ```text
-menu
+chatbot-ifb/
+│
+├── backend/
+│   ├── chatbot/
+│   └── manage.py
+│
+├── .venv/
+├── requirements.txt
+└── README.md
 ```
 
-As informações devem ser cadastradas e atualizadas com base em documentos e fontes oficiais.
-
-> [!WARNING]
-> O sistema não inventa prazos, contatos, regras de cotas ou informações institucionais.
+O diretório `.venv` é criado durante a configuração do ambiente virtual e não deve ser versionado.
 
 ---
 
@@ -169,7 +93,7 @@ As informações devem ser cadastradas e atualizadas com base em documentos e fo
 
 Antes de executar o projeto, instale:
 
-- Python.
+- Python em versão compatível com as dependências.
 - Git (opcional).
 - Windows PowerShell.
 - Visual Studio Code (recomendado).
@@ -179,51 +103,55 @@ Antes de executar o projeto, instale:
 
 ## 💻 Instalação e execução
 
-### 1. Configurar o ambiente virtual
+### 1. Configurar o ambiente virtual — Windows
 
-Abra o terminal do VS Code na pasta principal do projeto.
+Abra o terminal na pasta principal do projeto.
+
+Crie o ambiente virtual:
 
 ```powershell
 python -m venv .venv
 ```
 
-### 2. Instalar as dependências
+Instale as dependências:
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-### 3. Acessar o backend
+Acesse o diretório do backend:
 
 ```powershell
 cd backend
 ```
 
-### 4. Criar as migrações
+Crie as migrações:
 
 ```powershell
 ..\.venv\Scripts\python.exe manage.py makemigrations chatbot
 ```
 
-### 5. Configurar o banco de dados
+Execute as migrações:
 
 ```powershell
 ..\.venv\Scripts\python.exe manage.py migrate
 ```
 
-### 6. Criar o administrador
+Crie o usuário administrador:
 
 ```powershell
 ..\.venv\Scripts\python.exe manage.py createsuperuser
 ```
 
-Informe o nome de usuário, e-mail e senha solicitados pelo Django.
-
-### 7. Iniciar o servidor
+Inicie o servidor:
 
 ```powershell
 ..\.venv\Scripts\python.exe manage.py runserver
 ```
+
+Sistema disponível em:
+
+http://127.0.0.1:8000/
 
 ---
 
@@ -232,61 +160,117 @@ Informe o nome de usuário, e-mail e senha solicitados pelo Django.
 | Serviço | Endereço |
 |---|---|
 | Chatbot Web | http://127.0.0.1:8000/ |
-| Painel Administrativo | http://127.0.0.1:8000/admin/ |
+| Django Admin | http://127.0.0.1:8000/admin/ |
 
-<div align="center">
-
-<a href="http://127.0.0.1:8000/">
-  <img src="https://img.shields.io/badge/Acessar-Chatbot-15803D?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<a href="http://127.0.0.1:8000/admin/">
-  <img src="https://img.shields.io/badge/Painel-Administrativo-092E20?style=for-the-badge&logo=django&logoColor=white"/>
-</a>
-
-</div>
-
-> [!NOTE]
-> Os endereços acima funcionam somente quando o servidor local estiver em execução.
+> [!IMPORTANT]
+> O servidor Django deve permanecer em execução durante a utilização da aplicação.
 
 ---
 
-## ⚙️ Painel administrativo
+## 💬 Funcionamento do chatbot
 
-O Django Admin permite gerenciar os conteúdos disponibilizados pelo chatbot.
+O atendimento é realizado por meio de um menu interativo com opções numeradas de 1 a 9.
 
-### Configuração dos conteúdos
+O usuário seleciona uma opção e o sistema consulta o conteúdo correspondente no banco de dados, apresentando a resposta previamente cadastrada e sua fonte oficial.
 
-1. Acesse `/admin/`.
-2. Entre com as credenciais do superusuário.
-3. Localize a seção de conteúdos.
-4. Cadastre as opções de 1 a 9.
-5. Informe a resposta correspondente.
-6. Adicione a fonte oficial da informação.
-7. Salve o conteúdo.
+Para retornar ao menu principal, digite:
 
-O painel possibilita a atualização das respostas sem a necessidade de modificar diretamente o código-fonte.
+```text
+menu
+```
+
+### Fluxo de atendimento
+
+```mermaid
+flowchart TD
+    A[Início do atendimento] --> B[Menu principal]
+    B --> C[Selecionar opção]
+    C --> D{Opção válida?}
+    D -->|Sim| E[Consultar conteúdo]
+    D -->|Não| B
+    E --> F[Apresentar resposta]
+    F --> G[Apresentar fonte oficial]
+    G --> H[Digitar menu]
+    H --> B
+```
+
+O diagrama representa conceitualmente o fluxo de atendimento.
+
+---
+
+## ⚙️ Administração de conteúdos
+
+O sistema utiliza o Django Admin para gerenciamento das informações disponibilizadas pelo chatbot.
+
+Acesse:
+
+http://127.0.0.1:8000/admin/
+
+### Cadastro de conteúdos
+
+1. Entre com as credenciais do administrador.
+2. Acesse a seção de conteúdos.
+3. Cadastre uma opção entre 1 e 9.
+4. Informe a resposta correspondente.
+5. Adicione a fonte oficial da informação.
+6. Salve o registro.
+
+### Informações cadastradas
+
+| Informação | Descrição |
+|---|---|
+| Opção | Identificador da opção do menu |
+| Resposta | Conteúdo apresentado ao usuário |
+| Fonte oficial | Referência utilizada para a informação |
+
+O gerenciamento administrativo permite atualizar as respostas sem modificar diretamente o código-fonte.
+
+> [!WARNING]
+> Não devem ser cadastrados prazos, contatos, regras de cotas ou informações institucionais sem confirmação em fontes oficiais.
+
+---
+
+## 📡 Comunicação entre frontend e backend
+
+A aplicação utiliza JavaScript para comunicação com o backend Django por meio de uma API JSON.
+
+### Fluxo de comunicação
+
+```mermaid
+sequenceDiagram
+    participant U as Usuário
+    participant F as Frontend
+    participant B as Django
+    participant D as SQLite
+
+    U->>F: Seleciona uma opção
+    F->>B: Envia requisição
+    B->>D: Consulta conteúdo
+    D-->>B: Retorna informações
+    B-->>F: Resposta JSON
+    F-->>U: Exibe resposta
+```
+
+A comunicação entre os componentes permite separar a interface de atendimento das regras de processamento e persistência dos dados.
 
 ---
 
 ## 🗄️ Banco de dados
 
-O projeto utiliza SQLite integrado ao ORM do Django para armazenamento das informações.
+O projeto utiliza SQLite integrado ao ORM do Django.
 
 ### Organização conceitual dos dados
 
 ```mermaid
 flowchart LR
     A[(SQLite)] --> B[Conteúdos]
-    A --> C[Usuários Administrativos]
+    A --> C[Usuários administrativos]
     A --> D[Logs]
 
-    B --> E[Opção do Menu]
+    B --> E[Opção]
     B --> F[Resposta]
-    B --> G[Fonte Oficial]
+    B --> G[Fonte oficial]
 ```
-
-O diagrama representa os principais grupos de informações do sistema, não necessariamente os nomes físicos das tabelas.
 
 ### Regras de negócio
 
@@ -295,41 +279,36 @@ O diagrama representa os principais grupos de informações do sistema, não nec
 - As informações devem possuir fontes oficiais.
 - O gerenciamento dos conteúdos ocorre pelo painel administrativo.
 - Os logs não armazenam texto livre ou números de telefone.
+- O sistema não inventa informações institucionais.
+
+O diagrama representa a organização conceitual dos dados, não os nomes físicos das tabelas.
 
 ---
 
-## 📡 Comunicação entre frontend e backend
-
-A interface utiliza JavaScript para comunicação com o backend Django por meio de uma API JSON.
+## 🏗️ Arquitetura do sistema
 
 ```mermaid
-sequenceDiagram
-    participant U as Usuário
-    participant F as Frontend
-    participant B as Backend Django
-    participant D as SQLite
+flowchart LR
+    A[Usuário] --> B[Frontend HTML CSS JS]
+    B --> C[API JSON]
+    C --> D[Backend Django]
+    D --> E[ORM Django]
+    E --> F[(SQLite)]
 
-    U->>F: Seleciona opção
-    F->>B: Envia consulta
-    B->>D: Consulta conteúdo
-    D-->>B: Retorna informações
-    B-->>F: Resposta JSON
-    F-->>U: Exibe resposta
+    G[Administrador] --> H[Django Admin]
+    H --> E
+
+    D --> I[Registro de Logs]
 ```
 
-A separação entre interface e processamento facilita a manutenção e a evolução da aplicação.
+A aplicação utiliza separação de responsabilidades entre interface, processamento das consultas, administração de conteúdos e persistência de dados.
 
 ---
 
 ## 📱 Integração futura com WhatsApp
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/WhatsApp-Cloud%20API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Meta-Developers-0467DF?style=for-the-badge&logo=meta&logoColor=white"/>
-
-</div>
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+![Meta](https://img.shields.io/badge/Meta-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 
 A integração com o WhatsApp Cloud API está prevista como uma etapa futura do projeto.
 
@@ -339,9 +318,9 @@ A integração com o WhatsApp Cloud API está prevista como uma etapa futura do 
 flowchart LR
     A[Usuário WhatsApp] --> B[WhatsApp Cloud API]
     B --> C[Webhook HTTPS]
-    C --> D[Validação de Assinatura]
+    C --> D[Validação de assinatura]
     D --> E[Backend Django]
-    E --> F[(Banco de Dados)]
+    E --> F[(Banco de dados)]
     E --> B
     B --> A
 ```
@@ -353,37 +332,12 @@ flowchart LR
 - Número de telefone configurado.
 - Webhook público com HTTPS.
 - Validação de assinatura das requisições.
-- Proteção das credenciais.
+- Proteção dos tokens de acesso.
 - Autorização institucional.
 - Adequação às políticas da plataforma.
 
-> [!IMPORTANT]
-> A integração com o WhatsApp ainda não está implementada. O atendimento atual ocorre pela interface web.
-
----
-
-## 🔐 Segurança e privacidade
-
-O projeto considera práticas de proteção das informações e minimização da coleta de dados.
-
-- Autenticação administrativa.
-- Gerenciamento de conteúdos pelo Django Admin.
-- Logs sem armazenamento de texto livre.
-- Ausência de números de telefone nos logs.
-- Utilização de fontes oficiais.
-- Proteção das credenciais administrativas.
-
-Antes da publicação em produção, devem ser realizadas revisões relacionadas à:
-
-- Lei Geral de Proteção de Dados (LGPD).
-- Política de retenção de logs.
-- Configuração de HTTPS.
-- Segurança das variáveis de ambiente.
-- Permissões de acesso.
-- Proteção do banco de dados.
-- Atualização das dependências.
-
-Nunca publique senhas, tokens ou chaves de acesso no GitHub.
+> [!NOTE]
+> A integração com o WhatsApp não faz parte da implementação atual. O atendimento é realizado exclusivamente pela interface web.
 
 ---
 
@@ -395,9 +349,9 @@ Na pasta `backend`, execute:
 ..\.venv\Scripts\python.exe manage.py test
 ```
 
-Os testes automatizados auxiliam na identificação de falhas e na validação do comportamento da aplicação.
+Os testes auxiliam na validação das funcionalidades e do comportamento da aplicação.
 
-### Verificação do Django
+### Verificação do sistema
 
 ```powershell
 ..\.venv\Scripts\python.exe manage.py check
@@ -405,15 +359,34 @@ Os testes automatizados auxiliam na identificação de falhas e na validação d
 
 ### Validações recomendadas
 
-| Verificação | Finalidade |
+| Componente | Finalidade |
 |---|---|
-| Menu principal | Verificar as opções disponíveis. |
-| Consulta de conteúdo | Validar as respostas cadastradas. |
-| Retorno ao menu | Verificar o comando `menu`. |
-| Administração | Validar o gerenciamento dos conteúdos. |
-| API JSON | Verificar a comunicação entre componentes. |
-| Logs | Confirmar a ausência de dados desnecessários. |
-| Segurança | Revisar autenticação e configurações. |
+| Menu principal | Verificar a navegação |
+| Conteúdos | Validar as respostas cadastradas |
+| API JSON | Verificar a comunicação |
+| Banco de dados | Validar a persistência |
+| Django Admin | Verificar a administração |
+| Logs | Verificar a minimização dos dados |
+
+---
+
+## 🔐 Segurança e privacidade
+
+O projeto adota a minimização dos dados registrados nos logs, evitando o armazenamento de texto livre e números de telefone.
+
+Antes da implantação em produção, devem ser avaliados:
+
+- Segurança das credenciais administrativas.
+- Configuração de HTTPS.
+- Proteção das chaves e tokens de acesso.
+- Controle de permissões.
+- Política de retenção dos logs.
+- Atualização das dependências.
+- Backup do banco de dados.
+- Adequação à Lei Geral de Proteção de Dados (LGPD).
+- Validação dos conteúdos institucionais.
+
+Senhas, tokens, arquivos de ambiente e chaves de acesso não devem ser publicados no GitHub.
 
 ---
 
@@ -421,16 +394,16 @@ Os testes automatizados auxiliam na identificação de falhas e na validação d
 
 | Problema | Solução |
 |---|---|
-| Python não reconhecido | Verifique a instalação e o PATH. |
-| Django não encontrado | Instale as dependências do projeto. |
-| manage.py não encontrado | Acesse a pasta `backend`. |
-| Banco de dados indisponível | Execute as migrações. |
-| Painel administrativo inacessível | Verifique as credenciais do superusuário. |
-| Chatbot sem respostas | Confira os conteúdos cadastrados no admin. |
-| Página não abre | Verifique se o servidor está em execução. |
-| Porta 8000 ocupada | Utilize outra porta disponível. |
+| Python não encontrado | Verifique a instalação e o PATH |
+| Django não encontrado | Instale as dependências |
+| manage.py não encontrado | Acesse a pasta backend |
+| Banco de dados indisponível | Execute as migrações |
+| Chatbot sem respostas | Cadastre os conteúdos no Django Admin |
+| Admin inacessível | Verifique as credenciais administrativas |
+| Página não abre | Verifique se o servidor está em execução |
+| Porta 8000 ocupada | Utilize outra porta disponível |
 
-Para iniciar em uma porta alternativa:
+Para iniciar o servidor em outra porta:
 
 ```powershell
 ..\.venv\Scripts\python.exe manage.py runserver 8001
@@ -438,51 +411,22 @@ Para iniciar em uma porta alternativa:
 
 Acesse:
 
-```text
 http://127.0.0.1:8001/
-```
 
 ---
 
 ## 📐 Decisões de projeto
 
 - Utilização do Django para desenvolvimento do backend.
-- SQLite para simplificar a execução local.
-- Interface web desenvolvida com HTML, CSS e JavaScript.
+- SQLite para facilitar a execução local.
+- ORM do Django para gerenciamento dos dados.
+- Interface desenvolvida com HTML, CSS e JavaScript.
 - Comunicação entre componentes utilizando JSON.
-- Administração de conteúdos pelo Django Admin.
+- Administração centralizada pelo Django Admin.
 - Atendimento baseado em opções predefinidas.
-- Utilização de fontes oficiais para as respostas.
+- Respostas vinculadas a fontes oficiais.
 - Minimização dos dados armazenados nos logs.
 - Evolução planejada para novos canais de atendimento.
-
----
-
-## 📈 Roadmap
-
-### Funcionalidades atuais
-
-- [x] Interface web de atendimento.
-- [x] Backend Django.
-- [x] Menu interativo.
-- [x] Respostas previamente cadastradas.
-- [x] API JSON.
-- [x] Banco de dados SQLite.
-- [x] Painel administrativo.
-- [x] Registro de logs.
-- [x] Testes automatizados disponíveis.
-
-### Melhorias futuras
-
-- [ ] Integração com WhatsApp Cloud API.
-- [ ] Implementação de webhook HTTPS.
-- [ ] Migração do frontend para Angular.
-- [ ] Migração do banco de dados para PostgreSQL.
-- [ ] Orientações específicas sobre cotas.
-- [ ] Revisão de segurança e LGPD.
-- [ ] Validação institucional dos conteúdos.
-- [ ] Implantação em ambiente de produção.
-- [ ] Monitoramento da disponibilidade do serviço.
 
 ---
 
@@ -493,72 +437,68 @@ http://127.0.0.1:8001/
 | Interface HTML/CSS/JS | Implementado |
 | Backend Django | Implementado |
 | API JSON | Implementado |
-| Banco de dados SQLite | Implementado |
-| Administração de conteúdo | Implementado |
+| SQLite | Implementado |
+| Administração de conteúdos | Implementado |
 | Registro de logs | Implementado |
 | WhatsApp Cloud API | Planejado |
 | Angular | Planejado |
 | PostgreSQL | Planejado |
-| Publicação em produção | Pendente |
+| Orientações específicas de cotas | Pendente |
+| Implantação em produção | Pendente |
 | Homologação institucional | Pendente |
+
+---
+
+## 📈 Melhorias futuras
+
+- Integração com WhatsApp Cloud API.
+- Implementação de webhook HTTPS.
+- Desenvolvimento do frontend com Angular.
+- Migração do banco de dados para PostgreSQL.
+- Ampliação das opções de atendimento.
+- Orientações específicas sobre cotas.
+- Aprimoramento da acessibilidade.
+- Monitoramento da disponibilidade do serviço.
+- Containerização com Docker.
+- Implantação em ambiente de produção.
+
+Essas funcionalidades representam possibilidades de evolução e não fazem parte do escopo atual.
 
 ---
 
 ## ⚠️ Limitações
 
 - Protótipo acadêmico não oficial.
-- Atendimento dependente dos conteúdos cadastrados.
-- Não possui integração ativa com WhatsApp.
-- Não fornece orientação específica sobre cotas.
-- Não garante disponibilidade contínua em ambiente local.
-- Necessita de revisão de segurança antes da publicação.
-- Não substitui os canais oficiais de atendimento do IFB.
+- Dependência dos conteúdos previamente cadastrados.
+- Ausência de integração ativa com WhatsApp.
+- Ausência de orientação específica sobre cotas.
+- Necessidade de revisão de segurança e privacidade.
+- Disponibilidade limitada ao ambiente de execução.
+- Ausência de homologação institucional.
 
----
-
-## 🎓 Contexto acadêmico
-
-**Instituto Federal de Brasília — IFB**
-
-Projeto desenvolvido para aplicação de conhecimentos relacionados a:
-
-- Desenvolvimento Full Stack.
-- Engenharia de Software.
-- Desenvolvimento de Sistemas Web.
-- Banco de Dados.
-- Integração de APIs.
-- Automação de Atendimento.
-- Segurança da Informação.
-- Tecnologia aplicada à Educação.
+O sistema não substitui os canais oficiais de atendimento do Instituto Federal de Brasília.
 
 ---
 
 ## 👨‍💻 Autoria
 
-<div align="center">
+- **Autor:** Hallison Assunção
+- **Projeto:** Chatbot do Processo Seletivo
+- **Área:** Desenvolvimento de Software Full Stack
+- **Instituição:** Instituto Federal de Brasília (IFB)
 
-### Hallison Assunção
-
-**Full Stack Developer | Cybersecurity | AI**
-
-<a href="https://github.com/hallisonassuncao">
-  <img src="https://img.shields.io/badge/GitHub-Hallison%20Assunção-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.ifb.edu.br/">
-  <img src="https://img.shields.io/badge/Instituto%20Federal%20de%20Brasília-15803D?style=for-the-badge"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hallisonassuncao)
 
 ---
 
-**Instituto Federal de Brasília — IFB**
+<p align="center">
+  <strong>Instituto Federal de Brasília — IFB</strong>
+</p>
 
-Desenvolvido para fins acadêmicos e educacionais.
+<p align="center">
+  Desenvolvido para fins acadêmicos e educacionais.
+</p>
 
-### 🤖 Tecnologia • Educação • Automação • Inovação
-
-*Desenvolvendo soluções para conectar pessoas e informações.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:15803D,100:22C55E&height=120&section=footer" width="100%"/>
-
-</div>
+<p align="center">
+  🤖 Tecnologia, inovação e automação do atendimento acadêmico.
+</p>
